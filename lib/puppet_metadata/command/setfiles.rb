@@ -16,7 +16,7 @@ class SetfilesCommand < PuppetMetadata::BaseCommand
       beaker_hosts: nil,
     }
 
-    metadata.github_actions(options).outputs[:puppet_beaker_test_matrix].each do |os|
+    metadata.test_matrix(options).beaker.each do |os|
       puts "BEAKER_SETFILE=\"#{os[:env]['BEAKER_SETFILE']}\""
     end
   end

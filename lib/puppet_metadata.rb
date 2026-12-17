@@ -9,6 +9,7 @@ module PuppetMetadata
   autoload :GithubActions, 'puppet_metadata/github_actions'
   autoload :Metadata, 'puppet_metadata/metadata'
   autoload :OperatingSystem, 'puppet_metadata/operatingsystem'
+  autoload :TestMatrix, 'puppet_metadata/test_matrix'
 
   # Parse a JSON encoded metadata string
   # @param data A JSON encoded metadata string

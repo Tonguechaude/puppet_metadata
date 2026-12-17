@@ -273,6 +273,12 @@ module PuppetMetadata
       PuppetMetadata::GithubActions.new(self, options)
     end
 
+    # @param [Hash] options A hash containing the command line options
+    # @return [PuppetMetadata::TestMatrix] A CI-neutral TestMatrix instance
+    def test_matrix(options)
+      PuppetMetadata::TestMatrix.new(self, options)
+    end
+
     private
 
     def major_version_for_requirement(requirement)
