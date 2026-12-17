@@ -14,7 +14,7 @@ class GitlabCiCommand < PuppetMetadata::BaseCommand
       opts.on('--beaker-template NAME', 'Job template extended by acceptance jobs (default: .puppet-beaker)') do |value|
         options[:beaker_template] = value
       end
-      opts.on('--include PATH', 'Local file to include in the pipeline; can be repeated') do |value|
+      opts.on('--include PATH', 'Local file defining the template jobs, included in the pipeline; can be repeated') do |value|
         (options[:includes] ||= []) << value
       end
     end

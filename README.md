@@ -353,7 +353,8 @@ OpenVox 8 - Debian 12:
 ```
 
 It accepts the same `--collection`, `--domain`, `--minimum-major-puppet-version`, `--beaker-facter` and `--beaker-hosts` options as `metadata2gha`.
-`--unit-template` and `--beaker-template` change the extended jobs (`.puppet-unit` and `.puppet-beaker` by default), and `--include` can be repeated.
+`--unit-template` and `--beaker-template` change the extended jobs (`.puppet-unit` and `.puppet-beaker` by default).
+The child pipeline only contains what the command generates, so `--include` must point to the file(s) defining those templates; it can be repeated.
 
 The parent pipeline generates the file and triggers it:
 
